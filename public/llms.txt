@@ -2,7 +2,21 @@
 
 > A workspace for freelancers and small studios: clients, proposals, contracts, invoices, emails, time, forms, scheduling and workflows, connected. Open source (MIT): host it yourself for free from https://github.com/lucasdidier/thrive, or use Thrive Cloud for $10 a month or $100 a year after a 7-day free trial. Every feature is in both.
 
-Thrive suits people who sell projects, packages or hourly work. It doesn't take online payments yet, and it has no shared team workspaces yet.
+Thrive suits people who sell projects, packages or hourly work: designers, developers, consultants, coaches, photographers and studios of one to ten people.
+
+## Pricing and trial
+
+- Thrive Cloud: $10 a month or $100 a year, one plan with every feature. Cancel anytime.
+- 7-day free trial, no card required. Email and calendar sync start when you subscribe.
+- Self-hosted: free, same features, from the GitHub repository.
+- Start a trial: https://app.runonthrive.com/auth/sign-up
+
+## What it doesn't do yet
+
+- No online payments: invoices show the payment instructions you write (bank details or your own payment link), clients pay outside Thrive and you record the payment.
+- Signatures are typed names with a timestamp.
+- No recurring invoices or automatic payment reminders.
+- No shared team workspaces, no mobile app (it works in the browser), no accounting.
 
 ## Connect an AI assistant
 
@@ -12,6 +26,12 @@ Thrive suits people who sell projects, packages or hourly work. It doesn't take 
 
 ## Pages
 
-- [Landing page](https://runonthrive.com/): what Thrive does, and the beta request form
+- [Home](https://runonthrive.com/): what Thrive does, a live demo of the app, pricing and questions
+- [Pricing](https://runonthrive.com/#pricing): Thrive Cloud or self-hosted
+- [Comparisons](https://runonthrive.com/compare): honest comparisons with HoneyBook, Dubsado, Plutio, Moxie, 17hats, Bloom, SuiteDash, FreshBooks, Indy and Agiled
+- [Blog](https://runonthrive.com/blog): guides for freelancers on proposals, invoicing, pricing, clients and time tracking
+- [Source code](https://github.com/lucasdidier/thrive)
 - [Privacy](https://runonthrive.com/privacy)
 - [Terms](https://runonthrive.com/terms)
+
+The site and the app are available in English, German, French, Spanish, Italian, Dutch, Portuguese (Brazil), Polish, Turkish and Indonesian (for example https://runonthrive.com/fr, https://runonthrive.com/compare/de, https://runonthrive.com/blog/es).
